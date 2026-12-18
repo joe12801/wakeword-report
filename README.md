@@ -1,6 +1,7 @@
 # wakeword-report
 
-Porcupine 唤醒词可用性实测汇报（2026-12-18）的一页静态页，GitHub Pages 托管。
+Porcupine 唤醒词可用性实测汇报（2026-12-18）的静态页，GitHub Pages 托管。
 
 - 线上地址：https://joe12801.github.io/wakeword-report/
-- 页面源文件来自 `joe12801/wakeup-free` 仓库的 `docs/wakeword-test-report.html`
+- 首轮汇报（v2.2 / v3 / v4 全部唤醒词）：`index.html` ← `joe12801/wakeup-free` 的 `docs/wakeword-test-report.html`
+- 新包复测（MOSS_all + wakeword_windows，2026-12-18）：`moss-ww-report.html` ← `wakeup-free` 的 `docs/moss-ww-report.html`
